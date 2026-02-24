@@ -1,0 +1,13 @@
+Independent Class:
+    has no dependency on any other class.
+
+Dependent Class:
+    class which has dependency on another class for execution.
+
+
+Dependency Management:
+    Loose Coupling: Good practice
+    Tight Coupling: Bad practice
+
+Loose Coupling:
+    Dependency Injection
